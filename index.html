@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishesh Yadav — Footer & Signature Kit</title>
+
+  <!-- ============================================================
+    Author Info / SEO Meta Tags
+    Copy this block inside <head> of any website you build.
+  ============================================================ -->
+  <meta name="author" content="Vishesh Yadav">
+  <meta name="designer" content="Vishesh Yadav">
+  <meta name="developer" content="Vishesh Yadav">
+  <meta name="copyright" content="newcomputergyan.in">
+  <meta http-equiv="content-language" content="en">
+  <meta name="robots" content="index, follow">
+  <meta name="revisit-after" content="7 days">
+  <meta name="rating" content="general">
+  <!-- Open Graph (LinkedIn / Facebook) -->
+  <meta property="og:site_name" content="newcomputergyan.in">
+  <meta property="og:locale" content="en_IN">
+  <!-- ============================================================
+    End Author Info
+  ============================================================ -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&family=Dm+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== GLOBAL RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --accent: #7c3aed;
+      --accent2: #06b6d4;
+      --gold: #f59e0b;
+      --dark: #0f0f13;
+      --mid: #1e1e2e;
+      --light: #f4f4f5;
+      --mono: 'Space Mono', monospace;
+      --sans: 'Plus Jakarta Sans', sans-serif;
+      --display: 'Syne', sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: #0a0a10;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+
+    /* ===== PAGE HEADER ===== */
+    .page-header {
+      background: linear-gradient(135deg, #0f0f1a 0%, #1a0a2e 50%, #0a1a2e 100%);
+      padding: 60px 40px 50px;
+      text-align: center;
+      border-bottom: 1px solid rgba(124,58,237,0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    .page-header::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.15) 0%, transparent 70%);
+    }
+    .page-header h1 {
+      font-family: var(--display);
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      background: linear-gradient(135deg, #a78bfa, #67e8f9, #f59e0b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      position: relative;
+    }
+    .page-header p {
+      margin-top: 12px;
+      color: #94a3b8;
+      font-size: 1rem;
+      position: relative;
+    }
+    .page-header a {
+      color: #a78bfa;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(167,139,250,0.4);
+    }
+
+    /* ===== NAV PILLS ===== */
+    .nav-strip {
+      display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
+      padding: 24px 20px;
+      background: #111118;
+      border-bottom: 1px solid #1e1e30;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav-strip a {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: #94a3b8;
+      text-decoration: none;
+      padding: 6px 14px;
+      border: 1px solid #2a2a3e;
+      border-radius: 20px;
+      transition: all 0.2s;
+    }
+    .nav-strip a:hover { color: #a78bfa; border-color: #7c3aed; background: rgba(124,58,237,0.1); }
+
+    /* ===== SECTION WRAPPER ===== */
+    .section {
+      max-width: 1000px;
+      margin: 0 auto 80px;
+      padding: 0 20px;
+    }
+    .section-title {
+      font-family: var(--display);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #7c3aed;
+      margin: 60px 0 8px;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .section-title::after {
+      content: '';
+      flex: 1; height: 1px;
+      background: linear-gradient(90deg, rgba(124,58,237,0.5), transparent);
+    }
+    .section-label {
+      font-family: var(--display);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 30px;
+    }
+
+    /* ===== CODE BLOCK ===== */
+    .code-block {
+      background: #0d1117;
+      border: 1px solid #1e2a3a;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .code-header {
+      background: #161b22;
+      padding: 10px 20px;
+      display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid #1e2a3a;
+    }
+    .code-header span {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: #8b949e;
+    }
+    .code-dots { display: flex; gap: 6px; }
+    .code-dots i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+    .code-dots i:nth-child(1) { background: #ff5f57; }
+    .code-dots i:nth-child(2) { background: #febc2e; }
+    .code-dots i:nth-child(3) { background: #28c840; }
+    pre {
+      padding: 20px 24px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      line-height: 1.8;
+      color: #e6edf3;
+      white-space: pre;
+    }
+    .kw { color: #ff7b72; }
+    .str { color: #a5d6ff; }
+    .cm { color: #8b949e; font-style: italic; }
+    .fn { color: #d2a8ff; }
+    .num { color: #79c0ff; }
+
+    /* ===== DIVIDER ===== */
+    .divider {
+      text-align: center;
+      color: #4a4a6a;
+      font-size: 0.75rem;
+      font-family: var(--mono);
+      margin: 20px 0 30px;
+      letter-spacing: 0.1em;
+    }
+    .divider::before, .divider::after {
+      content: ' ─────────────── ';
+    }
+
+    /* ===== FOOTER PREVIEW WRAPPER ===== */
+    .footer-preview {
+      border: 1px solid #2a2a3e;
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+    .preview-label {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      color: #4a4a6a;
+      padding: 6px 16px;
+      background: #111118;
+      border-bottom: 1px solid #1e1e2e;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* ===== FOOTER COPY HINT ===== */
+    .copy-hint {
+      font-size: 0.72rem;
+      color: #475569;
+      font-family: var(--mono);
+      margin-bottom: 50px;
+      padding: 8px 16px;
+      border-left: 2px solid #7c3aed;
+      background: rgba(124,58,237,0.05);
+      border-radius: 0 6px 6px 0;
+    }
+
+    /* ============================================================
+       ░░░ FOOTER STYLES — 10 designs, all self-contained ░░░
+    ============================================================ */
+
+    /* --- FOOTER 1: Dark Minimal --- */
+    .footer-1 {
+      background: #0f0f13;
+      padding: 40px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-top: 1px solid #1e1e2e;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .footer-1 .f1-brand {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #f1f5f9;
+      letter-spacing: -0.02em;
+    }
+    .footer-1 .f1-brand span { color: #7c3aed; }
+    .footer-1 .f1-copy {
+      font-size: 0.78rem;
+      color: #475569;
+    }
+    .footer-1 .f1-link {
+      font-size: 0.78rem;
+      color: #7c3aed;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+    .footer-1 .f1-link:hover { border-bottom-color: #7c3aed; }
+
+    /* --- FOOTER 2: Gradient Glow --- */
+    .footer-2 {
+      background: linear-gradient(135deg, #1a0a2e, #0a1020);
+      padding: 48px 32px 28px;
+      text-align: center;
+      font-family: 'Syne', sans-serif;
+      position: relative;
+      overflow: hidden;
+    }
+    .footer-2::before {
+      content: '';
+      position: absolute;
+      bottom: -60px; left: 50%; transform: translateX(-50%);
+      width: 300px; height: 120px;
+      background: radial-gradient(ellipse, rgba(124,58,237,0.4), transparent 70%);
+      pointer-events: none;
+    }
+    .footer-2 .f2-name {
+      font-size: 1.6rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #a78bfa, #67e8f9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 6px;
+      position: relative;
+    }
+    .footer-2 .f2-tagline {
+      font-size: 0.8rem;
+      color: #64748b;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      position: relative;
+    }
+    .footer-2 .f2-link {
+      display: inline-block;
+      background: rgba(124,58,237,0.15);
+      border: 1px solid rgba(124,58,237,0.4);
+      color: #a78bfa;
+      text-decoration: none;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      letter-spacing: 0.05em;
+      position: relative;
+    }
+    .footer-2 .f2-copy {
+      margin-top: 24px;
+      font-size: 0.7rem;
+      color: #334155;
+      position: relative;
+    }
+
+    /* --- FOOTER 3: Terminal Style --- */
+    .footer-3 {
+      background: #0d1117;
+      border-top: 2px solid #238636;
+      padding: 32px;
+      font-family: 'Space Mono', monospace;
+    }
+    .footer-3 .f3-line { color: #8b949e; font-size: 0.75rem; line-height: 2; }
+    .footer-3 .f3-line .prompt { color: #3fb950; }
+    .footer-3 .f3-line .cmd { color: #e6edf3; }
+    .footer-3 .f3-line .out { color: #79c0ff; }
+    .footer-3 .f3-line .url { color: #a5d6ff; text-decoration: none; }
+    .footer-3 .f3-line .url:hover { text-decoration: underline; }
+    .footer-3 .f3-cursor {
+      display: inline-block;
+      width: 8px; height: 14px;
+      background: #3fb950;
+      vertical-align: middle;
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+
+    /* --- FOOTER 4: Glassmorphism --- */
+    .footer-4-wrap {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      padding: 8px;
+    }
+    .footer-4 {
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 36px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .footer-4 .f4-left {}
+    .footer-4 .f4-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #7c3aed, #06b6d4);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800;
+      font-size: 1rem;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .footer-4 .f4-name { font-weight: 700; color: #f1f5f9; font-size: 0.95rem; }
+    .footer-4 .f4-role { font-size: 0.72rem; color: #64748b; margin-top: 2px; }
+    .footer-4 .f4-right { text-align: right; }
+    .footer-4 .f4-link {
+      font-size: 0.78rem;
+      color: #a78bfa;
+      text-decoration: none;
+      display: block; margin-bottom: 4px;
+    }
+    .footer-4 .f4-link:hover { color: #67e8f9; }
+    .footer-4 .f4-copy { font-size: 0.7rem; color: #334155; margin-top: 8px; }
+
+    /* --- FOOTER 5: Bold Brutalist --- */
+    .footer-5 {
+      background: #f0ec3a;
+      border-top: 4px solid #000;
+      padding: 32px;
+      font-family: 'Syne', sans-serif;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-5 .f5-name {
+      font-size: 2rem;
+      font-weight: 800;
+      color: #000;
+      text-transform: uppercase;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    .footer-5 .f5-block {
+      background: #000;
+      color: #f0ec3a;
+      padding: 10px 20px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .footer-5 .f5-link {
+      display: block;
+      color: #f0ec3a;
+      text-decoration: none;
+      margin-top: 6px;
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+    }
+    .footer-5 .f5-copy { font-size: 0.72rem; color: #333; font-weight: 600; }
+
+    /* --- FOOTER 6: Neon Dark --- */
+    .footer-6 {
+      background: #050510;
+      padding: 44px 32px;
+      text-align: center;
+      font-family: 'Space Mono', monospace;
+      position: relative;
+    }
+    .footer-6::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, #06b6d4, #7c3aed, #f59e0b, transparent);
+    }
+    .footer-6 .f6-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 0 20px rgba(6,182,212,0.8), 0 0 40px rgba(6,182,212,0.4);
+      margin-bottom: 8px;
+    }
+    .footer-6 .f6-sep {
+      color: #1e2a3a;
+      margin: 0 8px;
+    }
+    .footer-6 .f6-link {
+      color: #67e8f9;
+      text-decoration: none;
+      font-size: 0.78rem;
+      text-shadow: 0 0 10px rgba(103,232,249,0.5);
+    }
+    .footer-6 .f6-link:hover {
+      text-shadow: 0 0 20px rgba(103,232,249,1);
+    }
+    .footer-6 .f6-copy {
+      margin-top: 16px;
+      font-size: 0.65rem;
+      color: #1e2a3a;
+      letter-spacing: 0.1em;
+    }
+
+    /* --- FOOTER 7: Editorial / Magazine --- */
+    .footer-7 {
+      background: #fafaf8;
+      border-top: 3px solid #111;
+      padding: 0;
+      font-family: 'DM Serif Display', serif;
+      overflow: hidden;
+    }
+    .footer-7-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 32px;
+      background: #111;
+      flex-wrap: wrap; gap: 12px;
+    }
+    .footer-7 .f7-big {
+      font-family: 'Syne', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #fafaf8;
+      letter-spacing: -0.05em;
+    }
+    .footer-7 .f7-byline {
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #64748b;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .footer-7-bottom {
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap; gap: 8px;
+    }
+    .footer-7 .f7-link {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.78rem;
+      color: #111;
+      text-decoration: none;
+      border-bottom: 1px solid #111;
+    }
+    .footer-7 .f7-copy {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.72rem;
+      color: #94a3b8;
+    }
+
+    /* --- FOOTER 8: Card Centered --- */
+    .footer-8-wrap {
+      background: #0f0f18;
+      padding: 32px;
+    }
+    .footer-8 {
+      max-width: 520px;
+      margin: 0 auto;
+      background: #1a1a2e;
+      border: 1px solid #2a2a3e;
+      border-radius: 20px;
+      padding: 32px;
+      text-align: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .footer-8 .f8-avatar {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%);
+      margin: 0 auto 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: #fff;
+    }
+    .footer-8 .f8-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #f1f5f9;
+    }
+    .footer-8 .f8-role {
+      font-size: 0.75rem;
+      color: #475569;
+      margin-top: 4px;
+    }
+    .footer-8 .f8-link {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 8px 22px;
+      background: linear-gradient(135deg, #7c3aed, #ec4899);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 100px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+    .footer-8 .f8-copy {
+      margin-top: 16px;
+      font-size: 0.68rem;
+      color: #334155;
+    }
+
+    /* --- FOOTER 9: Horizontal Bordered --- */
+    .footer-9 {
+      background: #f8f9fa;
+      border-top: 1px solid #e2e8f0;
+      padding: 24px 32px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 16px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .footer-9 .f9-copy { font-size: 0.72rem; color: #94a3b8; }
+    .footer-9 .f9-brand {
+      text-align: center;
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      color: #1e293b;
+      letter-spacing: -0.02em;
+    }
+    .footer-9 .f9-brand span { color: #7c3aed; }
+    .footer-9 .f9-link {
+      text-align: right;
+      font-size: 0.72rem;
+      color: #7c3aed;
+      text-decoration: none;
+    }
+    .footer-9 .f9-link:hover { text-decoration: underline; }
+
+    /* --- FOOTER 10: Full Width Dark Split --- */
+    .footer-10 {
+      background: #0a0a10;
+      padding: 48px 32px 24px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      border-top: 1px solid #1e1e2e;
+    }
+    .footer-10-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #1a1a2a;
+    }
+    .footer-10 .f10-brand {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #f1f5f9;
+    }
+    .footer-10 .f10-brand span {
+      background: linear-gradient(90deg, #7c3aed, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .footer-10 .f10-desc {
+      font-size: 0.78rem;
+      color: #475569;
+      margin-top: 8px;
+      max-width: 260px;
+    }
+    .footer-10 .f10-col-title {
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #64748b;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .footer-10 .f10-link {
+      display: block;
+      font-size: 0.78rem;
+      color: #94a3b8;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+    .footer-10 .f10-link:hover { color: #a78bfa; }
+    .footer-10-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 20px;
+    }
+    .footer-10 .f10-copy { font-size: 0.72rem; color: #334155; }
+    .footer-10 .f10-badge {
+      font-size: 0.7rem;
+      color: #475569;
+    }
+    .footer-10 .f10-badge a {
+      color: #7c3aed;
+      text-decoration: none;
+    }
+
+    /* ===== COMMENTS SECTION ===== */
+    .comments-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .lang-card {
+      background: #0d1117;
+      border: 1px solid #1e2a3a;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .lang-card-header {
+      padding: 10px 16px;
+      background: #161b22;
+      border-bottom: 1px solid #1e2a3a;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .lang-badge {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      padding: 3px 10px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+    .lang-card pre { padding: 16px; font-size: 0.72rem; }
+
+    /* Colors per language */
+    .badge-html { background: rgba(228,77,38,0.2); color: #e4532a; }
+    .badge-css { background: rgba(38,77,228,0.2); color: #569cd6; }
+    .badge-js { background: rgba(240,219,79,0.2); color: #f0db4f; }
+    .badge-py { background: rgba(55,178,77,0.2); color: #37b24d; }
+    .badge-c { background: rgba(100,149,237,0.2); color: #6495ed; }
+    .badge-cpp { background: rgba(0,122,204,0.2); color: #007acc; }
+    .badge-java { background: rgba(248,152,32,0.2); color: #f89820; }
+    .badge-php { background: rgba(119,123,180,0.2); color: #777bb4; }
+    .badge-ts { background: rgba(49,120,198,0.2); color: #3178c6; }
+    .badge-sql { background: rgba(0,174,239,0.2); color: #00aeef; }
+    .badge-go { background: rgba(0,173,216,0.2); color: #00add8; }
+    .badge-rs { background: rgba(222,165,132,0.2); color: #dea584; }
+    .badge-sh { background: rgba(77,175,74,0.2); color: #4daf4a; }
+    .badge-rb { background: rgba(204,52,45,0.2); color: #cc342d; }
+    .badge-kt { background: rgba(127,82,255,0.2); color: #7F52FF; }
+    .badge-dart { background: rgba(1,117,194,0.2); color: #0175C2; }
+
+    /* ===== PAGE FOOTER ===== */
+    .page-end {
+      margin-top: 80px;
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid #1a1a2a;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: #334155;
+    }
+    .page-end a { color: #7c3aed; text-decoration: none; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <div class="page-header">
+    <h1>Vishesh Yadav — Signature Kit</h1>
+    <p>10 Footer Styles + All-Language Comments + SEO Meta | Made for <a href="https://my-self-developer.netlify.app/" target="_blank">my-self-developer.netlify.app</a></p>
+  </div>
+
+  <!-- ===== JUMP NAV ===== -->
+  <nav class="nav-strip">
+    <a href="#meta">SEO Meta</a>
+    <a href="#f1">F1 Minimal</a>
+    <a href="#f2">F2 Glow</a>
+    <a href="#f3">F3 Terminal</a>
+    <a href="#f4">F4 Glass</a>
+    <a href="#f5">F5 Brutalist</a>
+    <a href="#f6">F6 Neon</a>
+    <a href="#f7">F7 Editorial</a>
+    <a href="#f8">F8 Card</a>
+    <a href="#f9">F9 Bordered</a>
+    <a href="#f10">F10 Full-Width</a>
+    <a href="#comments">Comments</a>
+  </nav>
+
+  <!-- ===== SEO META BLOCK ===== -->
+  <div class="section" id="meta">
+    <div class="section-title">01 &nbsp; SEO Signature</div>
+    <div class="section-label">Head Meta Tags — Copy inside &lt;head&gt;</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML — meta tags</span>
+      </div>
+<pre><span class="cm">&lt;!-- ================================================
+  Author : Vishesh Yadav
+  Site   : https://my-self-developer.netlify.app/
+  Project: newcomputergyan.in
+  ================================================ --&gt;</span>
+<span class="kw">&lt;meta</span> <span class="fn">name</span>=<span class="str">"author"</span> <span class="fn">content</span>=<span class="str">"Vishesh Yadav"</span><span class="kw">&gt;</span>
+<span class="kw">&lt;meta</span> <span class="fn">name</span>=<span class="str">"designer"</span> <span class="fn">content</span>=<span class="str">"Vishesh Yadav"</span><span class="kw">&gt;</span>
+<span class="kw">&lt;meta</span> <span class="fn">name</span>=<span class="str">"developer"</span> <span class="fn">content</span>=<span class="str">"Vishesh Yadav"</span><span class="kw">&gt;</span>
+<span class="kw">&lt;meta</span> <span class="fn">name</span>=<span class="str">"copyright"</span> <span class="fn">content</span>=<span class="str">"newcomputergyan.in"</span><span class="kw">&gt;</span>
+<span class="kw">&lt;meta</span> <span class="fn">http-equiv</span>=<span class="str">"content-language"</span> <span class="fn">content</span>=<span class="str">"en"</span><span class="kw">&gt;</span>
+<span class="kw">&lt;meta</span> <span class="fn">name</span>=<span class="str">"robots"</span> <span class="fn">content</span>=<span class="str">"index, follow"</span><span class="kw">&gt;</span>
+<span class="kw">&lt;meta</span> <span class="fn">name</span>=<span class="str">"revisit-after"</span> <span class="fn">content</span>=<span class="str">"7 days"</span><span class="kw">&gt;</span>
+<span class="cm">&lt;!-- Open Graph --&gt;</span>
+<span class="kw">&lt;meta</span> <span class="fn">property</span>=<span class="str">"og:site_name"</span> <span class="fn">content</span>=<span class="str">"newcomputergyan.in"</span><span class="kw">&gt;</span>
+<span class="kw">&lt;meta</span> <span class="fn">property</span>=<span class="str">"og:locale"</span> <span class="fn">content</span>=<span class="str">"en_IN"</span><span class="kw">&gt;</span></pre>
+    </div>
+    <div class="copy-hint">// Paste this block right after &lt;meta charset="UTF-8"&gt; in every project</div>
+  </div>
+
+  <!-- ===== FOOTER 1 ===== -->
+  <div class="section" id="f1">
+    <div class="section-title">02 &nbsp; Footer Style 1</div>
+    <div class="section-label">Dark Minimal — Clean & Professional</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"background:#0f0f13;padding:40px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid #1e1e2e;font-family:sans-serif;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:1.1rem;font-weight:700;color:#f1f5f9;"</span><span class="kw">&gt;</span>
+    Vishesh <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"color:#7c3aed;"</span><span class="kw">&gt;</span>Yadav<span class="kw">&lt;/span&gt;</span>
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:0.78rem;color:#475569;"</span><span class="kw">&gt;</span>
+    © 2025 newcomputergyan.in
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+     <span class="fn">style</span>=<span class="str">"font-size:0.78rem;color:#7c3aed;text-decoration:none;border-bottom:1px solid #7c3aed;"</span>
+     <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>
+    Portfolio →
+  <span class="kw">&lt;/a&gt;</span>
+<span class="kw">&lt;/footer&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <footer class="footer-1">
+        <div class="f1-brand">Vishesh <span>Yadav</span></div>
+        <div class="f1-copy">© 2025 newcomputergyan.in</div>
+        <a href="https://my-self-developer.netlify.app/" target="_blank" class="f1-link">Portfolio →</a>
+      </footer>
+    </div>
+    <div class="copy-hint">// Lightest weight footer — best for blogs, docs, dashboards</div>
+  </div>
+
+  <!-- ===== FOOTER 2 ===== -->
+  <div class="section" id="f2">
+    <div class="section-title">03 &nbsp; Footer Style 2</div>
+    <div class="section-label">Gradient Glow — Personal Branding</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"background:linear-gradient(135deg,#1a0a2e,#0a1020);padding:48px 32px 28px;text-align:center;font-family:'Segoe UI',sans-serif;position:relative;overflow:hidden;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:1.6rem;font-weight:800;background:linear-gradient(90deg,#a78bfa,#67e8f9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px;"</span><span class="kw">&gt;</span>
+    Vishesh Yadav
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:0.8rem;color:#64748b;letter-spacing:.15em;text-transform:uppercase;margin-bottom:20px;"</span><span class="kw">&gt;</span>
+    Web Developer
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+     <span class="fn">style</span>=<span class="str">"display:inline-block;background:rgba(124,58,237,.15);border:1px solid rgba(124,58,237,.4);color:#a78bfa;text-decoration:none;padding:8px 20px;border-radius:20px;font-size:.78rem;"</span>
+     <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>
+    my-self-developer.netlify.app
+  <span class="kw">&lt;/a&gt;</span>
+  <span class="kw">&lt;p</span> <span class="fn">style</span>=<span class="str">"margin-top:24px;font-size:.7rem;color:#334155;"</span><span class="kw">&gt;</span>
+    © 2025 newcomputergyan.in — All rights reserved
+  <span class="kw">&lt;/p&gt;</span>
+<span class="kw">&lt;/footer&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <footer class="footer-2">
+        <div class="f2-name">Vishesh Yadav</div>
+        <div class="f2-tagline">Web Developer</div>
+        <a href="https://my-self-developer.netlify.app/" target="_blank" class="f2-link">my-self-developer.netlify.app</a>
+        <p class="f2-copy">© 2025 newcomputergyan.in — All rights reserved</p>
+      </footer>
+    </div>
+    <div class="copy-hint">// Portfolio, agency or showcase sites ke liye perfect</div>
+  </div>
+
+  <!-- ===== FOOTER 3 ===== -->
+  <div class="section" id="f3">
+    <div class="section-title">04 &nbsp; Footer Style 3</div>
+    <div class="section-label">Terminal Style — Developer Flex</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"background:#0d1117;border-top:2px solid #238636;padding:32px;font-family:'Courier New',monospace;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;p</span> <span class="fn">style</span>=<span class="str">"color:#8b949e;font-size:.75rem;line-height:2;"</span><span class="kw">&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"color:#3fb950;"</span><span class="kw">&gt;</span>vishesh@dev<span class="kw">&lt;/span&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"color:#8b949e;"</span><span class="kw">&gt;</span>:~$ <span class="kw">&lt;/span&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"color:#e6edf3;"</span><span class="kw">&gt;</span>whoami<span class="kw">&lt;/span&gt;</span><span class="kw">&lt;br&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"color:#79c0ff;"</span><span class="kw">&gt;</span>Vishesh Yadav — Web Developer<span class="kw">&lt;/span&gt;&lt;br&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"color:#3fb950;"</span><span class="kw">&gt;</span>vishesh@dev<span class="kw">&lt;/span&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"color:#8b949e;"</span><span class="kw">&gt;</span>:~$ <span class="kw">&lt;/span&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"color:#e6edf3;"</span><span class="kw">&gt;</span>cat portfolio.txt<span class="kw">&lt;/span&gt;&lt;br&gt;</span>
+    <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+       <span class="fn">style</span>=<span class="str">"color:#a5d6ff;text-decoration:none;"</span>
+       <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>
+      https://my-self-developer.netlify.app/
+    <span class="kw">&lt;/a&gt;</span>
+  <span class="kw">&lt;/p&gt;</span>
+<span class="kw">&lt;/footer&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <footer class="footer-3">
+        <div class="f3-line"><span class="prompt">vishesh@dev</span>:~$ <span class="cmd">whoami</span></div>
+        <div class="f3-line"><span class="out">Vishesh Yadav — Web Developer</span></div>
+        <div class="f3-line"><span class="prompt">vishesh@dev</span>:~$ <span class="cmd">cat portfolio.txt</span></div>
+        <div class="f3-line"><a href="https://my-self-developer.netlify.app/" target="_blank" class="url">https://my-self-developer.netlify.app/</a></div>
+        <div class="f3-line"><span class="prompt">vishesh@dev</span>:~$ <span class="f3-cursor"></span></div>
+      </footer>
+    </div>
+    <div class="copy-hint">// Dev tools, SaaS, or any coder portfolio ke liye iconic</div>
+  </div>
+
+  <!-- ===== FOOTER 4 ===== -->
+  <div class="section" id="f4">
+    <div class="section-title">05 &nbsp; Footer Style 4</div>
+    <div class="section-label">Glassmorphism — Modern & Frosted</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"background:linear-gradient(135deg,#1a1a2e,#16213e);padding:8px;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"backdrop-filter:blur(20px);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:36px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;font-family:sans-serif;"</span><span class="kw">&gt;</span>
+    <span class="kw">&lt;div&gt;</span>
+      <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#7c3aed,#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;margin-bottom:10px;"</span><span class="kw">&gt;</span>VY<span class="kw">&lt;/div&gt;</span>
+      <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-weight:700;color:#f1f5f9;font-size:.95rem;"</span><span class="kw">&gt;</span>Vishesh Yadav<span class="kw">&lt;/div&gt;</span>
+      <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:.72rem;color:#64748b;margin-top:2px;"</span><span class="kw">&gt;</span>Web Developer<span class="kw">&lt;/div&gt;</span>
+    <span class="kw">&lt;/div&gt;</span>
+    <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"text-align:right;"</span><span class="kw">&gt;</span>
+      <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+         <span class="fn">style</span>=<span class="str">"font-size:.78rem;color:#a78bfa;text-decoration:none;display:block;margin-bottom:4px;"</span>
+         <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>Portfolio<span class="kw">&lt;/a&gt;</span>
+      <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:.7rem;color:#334155;margin-top:8px;"</span><span class="kw">&gt;</span>© 2025 newcomputergyan.in<span class="kw">&lt;/div&gt;</span>
+    <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;/footer&gt;</span>
+<span class="kw">&lt;/div&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <div class="footer-4-wrap">
+        <footer class="footer-4">
+          <div class="f4-left">
+            <div class="f4-avatar">VY</div>
+            <div class="f4-name">Vishesh Yadav</div>
+            <div class="f4-role">Web Developer</div>
+          </div>
+          <div class="f4-right">
+            <a href="https://my-self-developer.netlify.app/" target="_blank" class="f4-link">Portfolio</a>
+            <a href="https://newcomputergyan.in" target="_blank" class="f4-link">newcomputergyan.in</a>
+            <div class="f4-copy">© 2025 All rights reserved</div>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <div class="copy-hint">// App dashboards, SaaS products ke liye great</div>
+  </div>
+
+  <!-- ===== FOOTER 5 ===== -->
+  <div class="section" id="f5">
+    <div class="section-title">06 &nbsp; Footer Style 5</div>
+    <div class="section-label">Bold Brutalist — Statement Footer</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"background:#f0ec3a;border-top:4px solid #000;padding:32px;font-family:sans-serif;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:2rem;font-weight:800;color:#000;text-transform:uppercase;letter-spacing:-.04em;"</span><span class="kw">&gt;</span>
+    VISHESH YADAV
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"background:#000;color:#f0ec3a;padding:10px 20px;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;"</span><span class="kw">&gt;</span>
+    WEB DEVELOPER<span class="kw">&lt;br&gt;</span>
+    <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+       <span class="fn">style</span>=<span class="str">"color:#f0ec3a;text-decoration:none;font-size:.72rem;"</span>
+       <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>my-self-developer.netlify.app<span class="kw">&lt;/a&gt;</span>
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:.72rem;color:#333;font-weight:600;"</span><span class="kw">&gt;</span>
+    © 2025 newcomputergyan.in
+  <span class="kw">&lt;/div&gt;</span>
+<span class="kw">&lt;/footer&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <footer class="footer-5">
+        <div class="f5-name">VISHESH YADAV</div>
+        <div class="f5-block">WEB DEVELOPER<a href="https://my-self-developer.netlify.app/" target="_blank" class="f5-link">my-self-developer.netlify.app</a></div>
+        <div class="f5-copy">© 2025 newcomputergyan.in</div>
+      </footer>
+    </div>
+    <div class="copy-hint">// Creative agencies, design portfolios ke liye bold statement</div>
+  </div>
+
+  <!-- ===== FOOTER 6 ===== -->
+  <div class="section" id="f6">
+    <div class="section-title">07 &nbsp; Footer Style 6</div>
+    <div class="section-label">Neon Dark — Cyberpunk Vibes</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"background:#050510;padding:44px 32px;text-align:center;font-family:'Courier New',monospace;border-top:2px solid;border-image:linear-gradient(90deg,transparent,#06b6d4,#7c3aed,#f59e0b,transparent) 1;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:1.2rem;font-weight:700;color:#fff;text-shadow:0 0 20px rgba(6,182,212,.8),0 0 40px rgba(6,182,212,.4);margin-bottom:8px;"</span><span class="kw">&gt;</span>
+    VISHESH YADAV
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+     <span class="fn">style</span>=<span class="str">"color:#67e8f9;text-decoration:none;font-size:.78rem;text-shadow:0 0 10px rgba(103,232,249,.5);"</span>
+     <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>
+    my-self-developer.netlify.app
+  <span class="kw">&lt;/a&gt;</span>
+  <span class="kw">&lt;p</span> <span class="fn">style</span>=<span class="str">"margin-top:16px;font-size:.65rem;color:#1e2a3a;letter-spacing:.1em;"</span><span class="kw">&gt;</span>
+    © 2025 — newcomputergyan.in
+  <span class="kw">&lt;/p&gt;</span>
+<span class="kw">&lt;/footer&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <footer class="footer-6">
+        <div class="f6-name">VISHESH YADAV</div>
+        <a href="https://my-self-developer.netlify.app/" target="_blank" class="f6-link">my-self-developer.netlify.app</a>
+        <p class="f6-copy">© 2025 — newcomputergyan.in</p>
+      </footer>
+    </div>
+    <div class="copy-hint">// Gaming, tech, dev tools websites ke liye fire</div>
+  </div>
+
+  <!-- ===== FOOTER 7 ===== -->
+  <div class="section" id="f7">
+    <div class="section-title">08 &nbsp; Footer Style 7</div>
+    <div class="section-label">Editorial / Magazine — Sophisticated</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"background:#fafaf8;border-top:3px solid #111;font-family:sans-serif;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"display:flex;justify-content:space-between;align-items:center;padding:24px 32px;background:#111;flex-wrap:wrap;gap:12px;"</span><span class="kw">&gt;</span>
+    <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:2.2rem;font-weight:800;color:#fafaf8;letter-spacing:-.05em;"</span><span class="kw">&gt;</span>
+      VISHESH YADAV
+    <span class="kw">&lt;/div&gt;</span>
+    <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:#64748b;"</span><span class="kw">&gt;</span>
+      Web Developer &amp; Creator
+    <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"padding:16px 32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;"</span><span class="kw">&gt;</span>
+    <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+       <span class="fn">style</span>=<span class="str">"font-size:.78rem;color:#111;text-decoration:none;border-bottom:1px solid #111;"</span>
+       <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>my-self-developer.netlify.app<span class="kw">&lt;/a&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"font-size:.72rem;color:#94a3b8;"</span><span class="kw">&gt;</span>© 2025 newcomputergyan.in<span class="kw">&lt;/span&gt;</span>
+  <span class="kw">&lt;/div&gt;</span>
+<span class="kw">&lt;/footer&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <footer class="footer-7">
+        <div class="footer-7-top">
+          <div class="f7-big">VISHESH YADAV</div>
+          <div class="f7-byline">Web Developer &amp; Creator</div>
+        </div>
+        <div class="footer-7-bottom">
+          <a href="https://my-self-developer.netlify.app/" target="_blank" class="f7-link">my-self-developer.netlify.app</a>
+          <span class="f7-copy">© 2025 newcomputergyan.in</span>
+        </div>
+      </footer>
+    </div>
+    <div class="copy-hint">// Blogs, news sites, content platforms ke liye elegant</div>
+  </div>
+
+  <!-- ===== FOOTER 8 ===== -->
+  <div class="section" id="f8">
+    <div class="section-title">09 &nbsp; Footer Style 8</div>
+    <div class="section-label">Card Centered — Personal Touch</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"background:#0f0f18;padding:32px;font-family:sans-serif;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"max-width:520px;margin:0 auto;background:#1a1a2e;border:1px solid #2a2a3e;border-radius:20px;padding:32px;text-align:center;"</span><span class="kw">&gt;</span>
+    <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#7c3aed,#ec4899);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.2rem;color:#fff;"</span><span class="kw">&gt;</span>VY<span class="kw">&lt;/div&gt;</span>
+    <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-weight:700;color:#f1f5f9;font-size:1rem;"</span><span class="kw">&gt;</span>Vishesh Yadav<span class="kw">&lt;/div&gt;</span>
+    <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:.75rem;color:#475569;margin-top:4px;"</span><span class="kw">&gt;</span>Web Developer<span class="kw">&lt;/div&gt;</span>
+    <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+       <span class="fn">style</span>=<span class="str">"display:inline-block;margin-top:16px;padding:8px 22px;background:linear-gradient(135deg,#7c3aed,#ec4899);color:#fff;text-decoration:none;border-radius:100px;font-size:.78rem;font-weight:600;"</span>
+       <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>
+      View Portfolio
+    <span class="kw">&lt;/a&gt;</span>
+    <span class="kw">&lt;p</span> <span class="fn">style</span>=<span class="str">"margin-top:16px;font-size:.68rem;color:#334155;"</span><span class="kw">&gt;</span>
+      © 2025 newcomputergyan.in
+    <span class="kw">&lt;/p&gt;</span>
+  <span class="kw">&lt;/div&gt;</span>
+<span class="kw">&lt;/footer&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <div class="footer-8-wrap">
+        <div class="footer-8">
+          <div class="f8-avatar">VY</div>
+          <div class="f8-name">Vishesh Yadav</div>
+          <div class="f8-role">Web Developer</div>
+          <a href="https://my-self-developer.netlify.app/" target="_blank" class="f8-link">View Portfolio</a>
+          <p class="f8-copy">© 2025 newcomputergyan.in</p>
+        </div>
+      </div>
+    </div>
+    <div class="copy-hint">// Small apps, landing pages, portfolio websites ke liye cute & clean</div>
+  </div>
+
+  <!-- ===== FOOTER 9 ===== -->
+  <div class="section" id="f9">
+    <div class="section-title">10 &nbsp; Footer Style 9</div>
+    <div class="section-label">Horizontal Bordered — Light Professional</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"background:#f8f9fa;border-top:1px solid #e2e8f0;padding:24px 32px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;font-family:sans-serif;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"font-size:.72rem;color:#94a3b8;"</span><span class="kw">&gt;</span>© 2025 newcomputergyan.in<span class="kw">&lt;/span&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"text-align:center;font-weight:800;font-size:1rem;color:#1e293b;"</span><span class="kw">&gt;</span>
+    Vishesh <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"color:#7c3aed;"</span><span class="kw">&gt;</span>Yadav<span class="kw">&lt;/span&gt;</span>
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+     <span class="fn">style</span>=<span class="str">"text-align:right;font-size:.72rem;color:#7c3aed;text-decoration:none;display:block;"</span>
+     <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>
+    Portfolio →
+  <span class="kw">&lt;/a&gt;</span>
+<span class="kw">&lt;/footer&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <footer class="footer-9">
+        <span class="f9-copy">© 2025 newcomputergyan.in</span>
+        <div class="f9-brand">Vishesh <span>Yadav</span></div>
+        <a href="https://my-self-developer.netlify.app/" target="_blank" class="f9-link">Portfolio →</a>
+      </footer>
+    </div>
+    <div class="copy-hint">// Corporate, light-theme websites ke liye clean & balanced</div>
+  </div>
+
+  <!-- ===== FOOTER 10 ===== -->
+  <div class="section" id="f10">
+    <div class="section-title">11 &nbsp; Footer Style 10</div>
+    <div class="section-label">Full Width Split — Site-Scale Footer</div>
+    <div class="code-block">
+      <div class="code-header">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <span>HTML + Inline CSS</span>
+      </div>
+<pre><span class="kw">&lt;footer</span> <span class="fn">style</span>=<span class="str">"background:#0a0a10;padding:48px 32px 24px;font-family:sans-serif;border-top:1px solid #1e1e2e;"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;padding-bottom:32px;border-bottom:1px solid #1a1a2a;"</span><span class="kw">&gt;</span>
+    <span class="kw">&lt;div&gt;</span>
+      <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:1.4rem;font-weight:800;color:#f1f5f9;"</span><span class="kw">&gt;</span>
+        Vishesh <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"background:linear-gradient(90deg,#7c3aed,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"</span><span class="kw">&gt;</span>Yadav<span class="kw">&lt;/span&gt;</span>
+      <span class="kw">&lt;/div&gt;</span>
+      <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:.78rem;color:#475569;margin-top:8px;max-width:260px;"</span><span class="kw">&gt;</span>
+        Web Developer — Building cool stuff for the web.
+      <span class="kw">&lt;/div&gt;</span>
+    <span class="kw">&lt;/div&gt;</span>
+    <span class="kw">&lt;div&gt;</span>
+      <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:#64748b;margin-bottom:12px;font-weight:600;"</span><span class="kw">&gt;</span>Links<span class="kw">&lt;/div&gt;</span>
+      <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+         <span class="fn">style</span>=<span class="str">"display:block;font-size:.78rem;color:#94a3b8;text-decoration:none;margin-bottom:6px;"</span>
+         <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>Portfolio<span class="kw">&lt;/a&gt;</span>
+      <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://newcomputergyan.in"</span>
+         <span class="fn">style</span>=<span class="str">"display:block;font-size:.78rem;color:#94a3b8;text-decoration:none;"</span>
+         <span class="fn">target</span>=<span class="str">"_blank"</span><span class="kw">&gt;</span>newcomputergyan.in<span class="kw">&lt;/a&gt;</span>
+    <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;/div&gt;</span>
+  <span class="kw">&lt;div</span> <span class="fn">style</span>=<span class="str">"display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:20px;"</span><span class="kw">&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"font-size:.72rem;color:#334155;"</span><span class="kw">&gt;</span>© 2025 newcomputergyan.in<span class="kw">&lt;/span&gt;</span>
+    <span class="kw">&lt;span</span> <span class="fn">style</span>=<span class="str">"font-size:.7rem;color:#475569;"</span><span class="kw">&gt;</span>Designed &amp; Built by
+      <span class="kw">&lt;a</span> <span class="fn">href</span>=<span class="str">"https://my-self-developer.netlify.app/"</span>
+         <span class="fn">style</span>=<span class="str">"color:#7c3aed;text-decoration:none;"</span><span class="kw">&gt;</span>Vishesh Yadav<span class="kw">&lt;/a&gt;</span>
+    <span class="kw">&lt;/span&gt;</span>
+  <span class="kw">&lt;/div&gt;</span>
+<span class="kw">&lt;/footer&gt;</span></pre>
+    </div>
+    <div class="divider">LIVE PREVIEW</div>
+    <div class="footer-preview">
+      <div class="preview-label">output</div>
+      <footer class="footer-10">
+        <div class="footer-10-top">
+          <div>
+            <div class="f10-brand">Vishesh <span>Yadav</span></div>
+            <div class="f10-desc">Web Developer — Building cool stuff for the web.</div>
+          </div>
+          <div>
+            <div class="f10-col-title">Links</div>
+            <a href="https://my-self-developer.netlify.app/" target="_blank" class="f10-link">Portfolio</a>
+            <a href="https://newcomputergyan.in" target="_blank" class="f10-link">newcomputergyan.in</a>
+          </div>
+        </div>
+        <div class="footer-10-bottom">
+          <span class="f10-copy">© 2025 newcomputergyan.in</span>
+          <span class="f10-badge">Designed &amp; Built by <a href="https://my-self-developer.netlify.app/" target="_blank">Vishesh Yadav</a></span>
+        </div>
+      </footer>
+    </div>
+    <div class="copy-hint">// Multi-section product/company sites ke liye full footer</div>
+  </div>
+
+  <!-- ===================================================
+       ALL LANGUAGE COMMENTS SECTION
+  =================================================== -->
+  <div class="section" id="comments">
+    <div class="section-title">12 &nbsp; Signature Comments</div>
+    <div class="section-label">Copy-paste comments for every language</div>
+
+    <div class="comments-grid">
+
+      <!-- HTML -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-html">HTML</span>
+        </div>
+        <pre><span class="cm">&lt;!--
+  Author  : Vishesh Yadav
+  Portfolio: https://my-self-developer.netlify.app/
+  Site    : newcomputergyan.in
+--&gt;</span></pre>
+      </div>
+
+      <!-- CSS -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-css">CSS</span>
+        </div>
+        <pre><span class="cm">/*
+ * Author   : Vishesh Yadav
+ * Portfolio: https://my-self-developer.netlify.app/
+ * Site     : newcomputergyan.in
+ */</span></pre>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-js">JavaScript</span>
+        </div>
+        <pre><span class="cm">/**
+ * @author   Vishesh Yadav
+ * @portfolio https://my-self-developer.netlify.app/
+ * @site     newcomputergyan.in
+ */</span></pre>
+      </div>
+
+      <!-- TypeScript -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-ts">TypeScript</span>
+        </div>
+        <pre><span class="cm">/**
+ * @author   Vishesh Yadav
+ * @portfolio https://my-self-developer.netlify.app/
+ * @site     newcomputergyan.in
+ */</span></pre>
+      </div>
+
+      <!-- Python -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-py">Python</span>
+        </div>
+        <pre><span class="cm"># ──────────────────────────────────────
+# Author   : Vishesh Yadav
+# Portfolio: https://my-self-developer.netlify.app/
+# Site     : newcomputergyan.in
+# ──────────────────────────────────────</span></pre>
+      </div>
+
+      <!-- C -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-c">C</span>
+        </div>
+        <pre><span class="cm">/*
+ * Author   : Vishesh Yadav
+ * Portfolio: https://my-self-developer.netlify.app/
+ * Site     : newcomputergyan.in
+ */</span></pre>
+      </div>
+
+      <!-- C++ -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-cpp">C++</span>
+        </div>
+        <pre><span class="cm">// ──────────────────────────────────────
+// Author   : Vishesh Yadav
+// Portfolio: https://my-self-developer.netlify.app/
+// Site     : newcomputergyan.in
+// ──────────────────────────────────────</span></pre>
+      </div>
+
+      <!-- Java -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-java">Java</span>
+        </div>
+        <pre><span class="cm">/**
+ * @author   Vishesh Yadav
+ * @see      https://my-self-developer.netlify.app/
+ * @site     newcomputergyan.in
+ */</span></pre>
+      </div>
+
+      <!-- PHP -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-php">PHP</span>
+        </div>
+        <pre><span class="cm">/**
+ * @author   Vishesh Yadav
+ * @link     https://my-self-developer.netlify.app/
+ * @site     newcomputergyan.in
+ */</span></pre>
+      </div>
+
+      <!-- SQL -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-sql">SQL</span>
+        </div>
+        <pre><span class="cm">-- ──────────────────────────────────────
+-- Author   : Vishesh Yadav
+-- Portfolio: https://my-self-developer.netlify.app/
+-- Site     : newcomputergyan.in
+-- ──────────────────────────────────────</span></pre>
+      </div>
+
+      <!-- Go -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-go">Go</span>
+        </div>
+        <pre><span class="cm">// ──────────────────────────────────────
+// Author   : Vishesh Yadav
+// Portfolio: https://my-self-developer.netlify.app/
+// Site     : newcomputergyan.in
+// ──────────────────────────────────────</span></pre>
+      </div>
+
+      <!-- Rust -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-rs">Rust</span>
+        </div>
+        <pre><span class="cm">// ──────────────────────────────────────
+// Author   : Vishesh Yadav
+// Portfolio: https://my-self-developer.netlify.app/
+// Site     : newcomputergyan.in
+// ──────────────────────────────────────</span></pre>
+      </div>
+
+      <!-- Shell / Bash -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-sh">Bash / Shell</span>
+        </div>
+        <pre><span class="cm"># ──────────────────────────────────────
+# Author   : Vishesh Yadav
+# Portfolio: https://my-self-developer.netlify.app/
+# Site     : newcomputergyan.in
+# ──────────────────────────────────────</span></pre>
+      </div>
+
+      <!-- Ruby -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-rb">Ruby</span>
+        </div>
+        <pre><span class="cm"># ──────────────────────────────────────
+# Author   : Vishesh Yadav
+# Portfolio: https://my-self-developer.netlify.app/
+# Site     : newcomputergyan.in
+# ──────────────────────────────────────</span></pre>
+      </div>
+
+      <!-- Kotlin -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-kt">Kotlin</span>
+        </div>
+        <pre><span class="cm">/**
+ * @author   Vishesh Yadav
+ * @portfolio https://my-self-developer.netlify.app/
+ * @site     newcomputergyan.in
+ */</span></pre>
+      </div>
+
+      <!-- Dart -->
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <span class="lang-badge badge-dart">Dart / Flutter</span>
+        </div>
+        <pre><span class="cm">/// ──────────────────────────────────────
+/// Author   : Vishesh Yadav
+/// Portfolio: https://my-self-developer.netlify.app/
+/// Site     : newcomputergyan.in
+/// ──────────────────────────────────────</span></pre>
+      </div>
+
+    </div><!-- end comments-grid -->
+  </div>
+
+  <!-- ===== PAGE FOOTER ===== -->
+  <div class="page-end">
+    Built by <a href="https://my-self-developer.netlify.app/" target="_blank">Vishesh Yadav</a> •
+    newcomputergyan.in • © 2025
+  </div>
+
+</body>
+</html>
